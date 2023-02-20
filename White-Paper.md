@@ -9,12 +9,15 @@
 
 (5) Blockchain
 
-(6)Tokenomics
+(6) Tokenomics
 
-(7)Social Media's 
+(7) More info 
+
+(8) Social Media's 
 
 
 (1)         LEGAL NOTICES
+
 ZtlCoin does not represent the
 ownership or equity of any company, but
 rather represents its utility value, as
@@ -47,6 +50,7 @@ securities in any jurisdiction.
 
 
 (2)       ABOUT   ZtlCoin 
+
 ZtlCoin is a standardized BEP20 token  based on Binance Block Chain (BSC)
 Which will serve as payment mode on it platform, peg.and also create opportunity for new crypto user's.
 
@@ -80,7 +84,8 @@ platform launched by Binance based on the Go
 Ethereum (Geth) client, making it compatible with
 blockchain apps developed for the Ethereum Network
 
-                   BLOCKCHAIN INFO 
+(5)         BLOCKCHAIN INFO 
+
 Blockchain is a system of recording information in
 a way that makes it difficult or impossible to
 change, hack, or cheat the system. A blockchain is
@@ -88,7 +93,8 @@ essentially a digital ledger of transactions that is
 duplicated and distributed across the entire
 network of computer systems on the blockchain.
 
-            TOKENOMICS
+(6)            TOKENOMICS
+
 Symbol: ZTL
 
 Total Supply: 6000,000,000
@@ -99,7 +105,8 @@ Specification: BEP-20
 
 Contract Adress: 
 
-               MORE INFO
+(7)         MORE INFO
+
 40% Add to liquidity pool 
 
 30% Add to circulatory 
@@ -108,7 +115,8 @@ Contract Adress:
 
 10%Team
 
-            SOCIAL MEDIA
+(8)         SOCIAL MEDIA
+
 GitHub.✅ https://github.com/ztlcoin
 
 Telegram✅https://t.me/Ztlcoin_ENGLISH
