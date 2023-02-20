@@ -90,14 +90,22 @@ network of computer systems on the blockchain.
 
             TOKENOMICS
 Symbol: ZTL
+
 Total Supply: 6000,000,000
+
 Network: Binance smart chain
+
 Specification: BEP-20
-Contract: 
+
+Contract Adress: 
+
                MORE INFO
 40% Add to liquidity pool 
+
 30% Add to circulatory 
+
 20% community Development
+
 10%Team
 
             SOCIAL MEDIA
