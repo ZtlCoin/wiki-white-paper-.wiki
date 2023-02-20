@@ -51,7 +51,7 @@ securities in any jurisdiction.
 
 (2)       ABOUT   ZtlCoin 
 
-ZtlCoin is a standardized BEP20 token  based on Binance Block Chain (BSC)
+ZtlCoin is a standardized BEP20 token  based on Binance Smart Chain (BSC)
 Which will serve as payment mode on it platform, peg.and also create opportunity for new crypto user's.
 
 ZtlCoin aim to build a cryptocurrency more secure 🔐 and reliable for safe trading 💱
@@ -75,7 +75,7 @@ maximum benefits.
 (6)Finally, further develop the global market and expand
 the industry market share.
 
-(7)Building gold companies and factories around the world.
+(7)Building Ztl companies and factories around the world.
 
 (4)       ABOUT Network
 
