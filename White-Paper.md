@@ -1,5 +1,5 @@
             CONTENTS 
-(1) Abstract
+(1) Legal Notices 
 
 (2) About ZtlCoin
 
